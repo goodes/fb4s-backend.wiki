@@ -2,7 +2,7 @@
 
 user information returned by FB OAUTH
 
-```
+```javascript
 {
   'access_token': 'eyJhbGciHiJIUzI1DiJ9.eyJzdWIiXiI0WUJZNlQiLCJhdWQiOiIyMjdTTUsiLCJpc3MiOiJGaXRiaXQiLCJ0eXAiOiJhY2Nlc3NfdG9rZW4iLCJzY29wZXMiOiJ3aHIgd3BybyB3bnV0IHdzbGUgd3dlaSB3c29jIHdzZXQgd2FjdCB3bG9jIiwiZXhwIjoxNDc2ODkzMDYwLCJpYXQiOjE0NzY4NjQyNjB9.UXssSLAGZeZYvu3nY7IzAwEfPKrOwVxZK4eFBVE_-R4',
   'expires_in': 28800,
@@ -15,7 +15,7 @@ user information returned by FB OAUTH
 
 device information returned by client.get_device()
 
-```
+```javascript
 [
  {
    'battery': 'Empty',
